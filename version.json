@@ -1,13 +1,21 @@
 {
-  "versionName": "2.3.0",
-  "versionCode": 30,
+  "versionName": "2.3.1",
+  "versionCode": 31,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.3.0/PsychoRef-2.3.0-debug.apk",
-  "summary": "دفعة تنزيل 1: 23 دواء نفسي جديد من ملصقات FDA + واجهة عربية بالكامل وبلوكات نص المصدر مطوية + الرئيسية نضيفة.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.3.1/PsychoRef-2.3.1-debug.apk",
+  "summary": "الموسوعة بقت أقسام بس: أدوية كل مرض تتخفي لحد ما تضغط «إظهار».",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.3.1",
+      "date": "2026-12-11",
+      "changes": [
+        "موسوعة الأدوية: كل مرض بيظهر كعنوان لوحده مع عدّاد أدويته وزر «إظهار»، والأدوية تتفتح بس عند الضغط. جوه القسم المفتوح فيه لينك لصفحة المرض كاملة.",
+        "الرئيسية: اتشال بلوك «تصنيفات الأدوية» و«آخر ما شاهدت»، والسجل بقى بند في القايمة الجانبية."
+      ]
+    },
     {
       "version": "2.3.0",
       "date": "2026-12-11",
