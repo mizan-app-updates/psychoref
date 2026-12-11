@@ -1,13 +1,21 @@
 {
-  "versionName": "1.9.3",
-  "versionCode": 26,
+  "versionName": "2.0.0",
+  "versionCode": 27,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.3/PsychoRef-1.9.3-debug.apk",
-  "summary": "مراجعة روابط كل الأقسام: 5 أنواع ربط اتصلحت في آخر دفعة، وإجمالي المراجعة 175 ربط.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.0.0/PsychoRef-2.0.0-debug.apk",
+  "summary": "دفعة محتوى: 6 أدوية جديدة + 12 ربط لحالات كانت فاضية (الربو، الغدة الدرقية، الدوار، الأنيميا، الكساح، الصدفية المفصلية، الشره المرضي).",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-11",
+      "changes": [
+        "6 أدوية جديدة: Apixaban/Rivaroxaban/Dabigatran (رجفان أذيني)، Liothyronine/Propylthiouracil (الغدة الدرقية)، Fluticasone/Salmeterol (الربو).",
+        "12 ربط جديد لحالات كانت فاضية، والروابط بقت 187، والأدوية 219."
+      ]
+    },
     {
       "version": "1.9.3",
       "date": "2026-12-11",
