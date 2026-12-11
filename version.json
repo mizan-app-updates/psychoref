@@ -1,13 +1,22 @@
 {
-  "versionName": "2.6.0",
-  "versionCode": 41,
+  "versionName": "2.7.0",
+  "versionCode": 42,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.6.0/PsychoRef-2.6.0-debug.apk",
-  "summary": "أعراض الانسحاب وخطة التخفيض بقت من ملصق FDA نفسه لكل دواء، وإرشاد CANMAT 2023 العام للفئات اللي ملصقها ساكت — بمصدره.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.7.0/PsychoRef-2.7.0-debug.apk",
+  "summary": "دفعة المفاصل والعظام (+106 دواء) + سعر العلبة وسعر الشريط لكل اسم مصري، وأوديت كامل للأسماء المصرية.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.7.0",
+      "date": "2026-12-11",
+      "changes": [
+        "دفعة المفاصل والعظام: 106 دواء جديد من ملصقات FDA — الإجمالي 501 دواء.",
+        "الأدوية المصرية: كل صف فيه سعر العلبة وسعر الشريط. سعر الشريط بيتحسب بس لو المصدر مذكور فيه تقسيم الشرائط؛ غير كده مكتوب «غير متاح» مع السبب — مفيش تخمين.",
+        "أوديت الأسماء المصرية: 25,070 اسم، 6,144 مربوط (5,717 صف معروض على 323 دواء)، و18,926 غير مربوط كلهم مسجلين بالاسم والسبب في content/egypt-unlinked.json."
+      ]
+    },
     {
       "version": "2.6.0",
       "date": "2026-12-11",
