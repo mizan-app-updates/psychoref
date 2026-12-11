@@ -1,13 +1,22 @@
 {
-  "versionName": "2.7.1",
-  "versionCode": 43,
-  "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.7.1/PsychoRef-2.7.1-debug.apk",
-  "summary": "سعر الوحدة وسعر الشريط لكل اسم مصري: الوحدة حساب دقيق، والشريط تقديري بأساسه مكتوب على الصف، والسوائل والأمبولات بسعر الوحدة.",
-  "dataBuild": "2026-12-11",
+  "versionName": "2.7.2",
+  "versionCode": 44,
+  "date": "2026-12-12",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.7.2/PsychoRef-2.7.2-debug.apk",
+  "summary": "توحيد شكل قايمة الأدوية المصرية في كارت واحد، وأرقام عربية وفاصل عشري واحد في كل سطر سعر.",
+  "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.7.2",
+      "date": "2026-12-12",
+      "changes": [
+        "قايمة الأدوية المصرية بقت في كارت واحد متصل — مفيش صف بيخرج عن الحاوية بعد أول بند.",
+        "كل الأرقام عربية في كل سطر السعر، بما فيها سطر الأساس («على أساس ١٠ أقراص في الشريط»).",
+        "فاصل عشري واحد (٫) في كل الأسعار على كل الصفوف."
+      ]
+    },
     {
       "version": "2.7.1",
       "date": "2026-12-11",
