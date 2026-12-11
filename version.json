@@ -1,13 +1,21 @@
 {
-  "versionName": "2.4.0",
-  "versionCode": 35,
+  "versionName": "2.4.1",
+  "versionCode": 36,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.4.0/PsychoRef-2.4.0-debug.apk",
-  "summary": "ترجمة عربية مخزّنة جوه التطبيق لكل الـ258 دواء — بتشتغل أوفلاين بشارة «ترجمة آلية»، والنص الإنجليزي الأصلي محفوظ.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.4.1/PsychoRef-2.4.1-debug.apk",
+  "summary": "شارة «ترجمة آلية» مرة واحدة في هيدر الكارت، وتصحيح مصطلحات PMDD والقلق الاجتماعي في القاموس.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.4.1",
+      "date": "2026-12-11",
+      "changes": [
+        "شارة «ترجمة آلية» بقت مرة واحدة في هيدر كل كارت بدل ما تتكرر على كل سطر.",
+        "تصحيح مصطلحات: PMDD = «اضطراب المزاج قبل الحيض»، والقلق الاجتماعي = «اضطراب القلق الاجتماعي»، والاتنين اتضافوا لقاموس المصطلحات الثابت."
+      ]
+    },
     {
       "version": "2.4.0",
       "date": "2026-12-11",
