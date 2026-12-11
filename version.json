@@ -1,13 +1,20 @@
 {
-  "versionName": "1.9.2",
-  "versionCode": 25,
+  "versionName": "1.9.3",
+  "versionCode": 26,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.2/PsychoRef-1.9.2-debug.apk",
-  "summary": "تصحيح 11 نوع ربط في القسم النفسي (علاج مساعد بدل علاج أساسي) حسب نص الملصق.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.3/PsychoRef-1.9.3-debug.apk",
+  "summary": "مراجعة روابط كل الأقسام: 5 أنواع ربط اتصلحت في آخر دفعة، وإجمالي المراجعة 175 ربط.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "1.9.3",
+      "date": "2026-12-11",
+      "changes": [
+        "مراجعة روابط باقي الأقسام: Acetylcysteine بقى «علاج مساعد» وأدوية الإنفلونزا بقت «يقلل خطر» حسب نص الملصق."
+      ]
+    },
     {
       "version": "1.9.2",
       "date": "2026-12-11",
