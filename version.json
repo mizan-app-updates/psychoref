@@ -1,13 +1,21 @@
 {
-  "versionName": "2.0.0",
-  "versionCode": 27,
+  "versionName": "2.1.0",
+  "versionCode": 28,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.0.0/PsychoRef-2.0.0-debug.apk",
-  "summary": "دفعة محتوى: 6 أدوية جديدة + 12 ربط لحالات كانت فاضية (الربو، الغدة الدرقية، الدوار، الأنيميا، الكساح، الصدفية المفصلية، الشره المرضي).",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.1.0/PsychoRef-2.1.0-debug.apk",
+  "summary": "كارت دواء مختصر في كل القوائم + بوستر 16:9 في صفحة الدواء، مع بديل أنيق للدواء اللي ملهوش صورة رسمية.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-11",
+      "changes": [
+        "كارت الدواء في القوائم بقى مختصر (صورة/حرف + الاسم عربي وإنجليزي + التصنيف + نوع الاستخدام).",
+        "بوستر 16:9 في صفحة الدواء مع سطر المصدر DailyMed وSET ID، وبديل بالحرف لو مفيش صورة رسمية."
+      ]
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-11",
