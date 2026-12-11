@@ -1,13 +1,24 @@
 {
-  "versionName": "2.2.0",
-  "versionCode": 29,
+  "versionName": "2.3.0",
+  "versionCode": 30,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.2.0/PsychoRef-2.2.0-debug.apk",
-  "summary": "دفعة المحتوى الأولى (هضمي + غدد صماء + كلى): 16 دواء جديد و14 حالة، مع دفعة التصميم الكاملة (كروت 2×2، أفاتار، البوستر لآخر الصفحة، هرمية خطوط).",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.3.0/PsychoRef-2.3.0-debug.apk",
+  "summary": "دفعة تنزيل 1: 23 دواء نفسي جديد من ملصقات FDA + واجهة عربية بالكامل وبلوكات نص المصدر مطوية + الرئيسية نضيفة.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.3.0",
+      "date": "2026-12-11",
+      "changes": [
+        "23 دواء نفسي جديد من ملصقات FDA بـSET ID وتاريخه وATC والمادة الفعالة: esketamine، lecanemab، donanemab، solriamfetol، viloxazine، lofexidine، nalmefene، nicotine، methamphetamine، clobazam، meprobamate، protriptyline، trimipramine، amoxapine، nefazodone، milnacipran، gepirone، benzgalantamine وغيرها. الإجمالي 258 دواء.",
+        "63 مادة نفسية اتستبعدت لأنها ملهاش ملصق FDA — مسجلة بالاسم والسبب في excluded-no-fda-label.json.",
+        "الواجهة عربية: أسماء الأقسام والحالات والتصنيفات والشارات؛ ملخص الحالة بترجمة آلية مع شارة؛ MedlinePlus بقى «ميدلاين بلس».",
+        "كل بلوكات نص المصدر مطوية افتراضيًا وتتفتح بالضغط، والإنجليزي جوه «النص الأصلي».",
+        "الرئيسية: اتشال بلوك «تصنيفات الأدوية» و«آخر ما شاهدت»، والسجل بند في القايمة الجانبية."
+      ]
+    },
     {
       "version": "2.2.0",
       "date": "2026-12-11",
