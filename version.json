@@ -1,13 +1,23 @@
 {
-  "versionName": "2.4.1",
-  "versionCode": 36,
+  "versionName": "2.5.0",
+  "versionCode": 37,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.4.1/PsychoRef-2.4.1-debug.apk",
-  "summary": "شارة «ترجمة آلية» مرة واحدة في هيدر الكارت، وتصحيح مصطلحات PMDD والقلق الاجتماعي في القاموس.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.5.0/PsychoRef-2.5.0-debug.apk",
+  "summary": "دفعة نزلات البرد: 140 دواء جديد من ملصقات FDA — الإجمالي 395 دواء، مع ترجمة عربية مخزّنة للكل وعدّاد في كارت كل بند.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.5.0",
+      "date": "2026-12-11",
+      "changes": [
+        "دفعة نزلات البرد والإنفلونزا: 140 دواء جديد بملصقات FDA كاملة (مضادات حيوية، مضادات هيستامين، مزيلات احتقان، كحة، فيروسات) — الإجمالي 395 دواء.",
+        "208 مادة استُبعدت لعدم وجود ملصق FDA، و3 أدوية اتستبعدت لأن SET ID بتاعها مكرر — الكل مسجّل بالسبب في excluded-no-fda-label.json.",
+        "ترجمة عربية مخزّنة أوفلاين لكل الـ395 دواء.",
+        "كارت كل بند في صفحة الدواء بقى فيه عدّاد صغير جنب العنوان."
+      ]
+    },
     {
       "version": "2.4.1",
       "date": "2026-12-11",
