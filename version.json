@@ -1,13 +1,22 @@
 {
-  "versionName": "2.9.2",
-  "versionCode": 58,
+  "versionName": "2.9.3",
+  "versionCode": 59,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.9.2/PsychoRef-2.9.2-debug.apk",
-  "summary": "المستلزمات كتطبيق جوه تطبيق + صفحة المنتج بشكل المرجع (جاليري وشركة واسم عربي وسعر ووصف).",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.9.3/PsychoRef-2.9.3-debug.apk",
+  "summary": "صفحة المنتج بشكل المرجع: صورة كبيرة، شركة، اسم، سعر، وصف، وزر مفضة بنفسجي بعرض الشاشة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.9.3",
+      "date": "2026-12-12",
+      "changes": [
+        "صفحة المنتج: الصورة بقت في بانل كبير بتدرّج بنفسجي زي المرجع، وزر «أضف إلى المفضلة» بقى بنفسجي معتم بعرض الشاشة (كان أبيض وأخضر).",
+        "ألوان القسم كلها بنفسجية: مفيش أخضر من التطبيق الأساسي ظاهر جوه المستلزمات.",
+        "الترتيب زي المطلوب: صورة ← شركة ← اسم ← سعر ← وصف ← الشكل والحجم والمكونات ← زر المفضلة."
+      ]
+    },
     {
       "version": "2.9.2",
       "date": "2026-12-12",
