@@ -1,13 +1,20 @@
 {
-  "versionName": "1.9.1",
-  "versionCode": 24,
+  "versionName": "1.9.2",
+  "versionCode": 25,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.1/PsychoRef-1.9.1-debug.apk",
-  "summary": "مراجعة روابط القلب والضغط: 6 روابط اتشالت و3 أنواع ربط اتصلحت، والروابط 175. زائد توضيح على صفحة حصى المرارة.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.2/PsychoRef-1.9.2-debug.apk",
+  "summary": "تصحيح 11 نوع ربط في القسم النفسي (علاج مساعد بدل علاج أساسي) حسب نص الملصق.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "1.9.2",
+      "date": "2026-12-11",
+      "changes": [
+        "تصحيح 15 نوع ربط: Asenapine/Risperidone/Ziprasidone → الفصام، Clonidine/Guanfacine → فرط الحركة، Valproic/Topiramate/Divalproex → الصرع والنوبات، Divalproex/Topiramate → الصداع النصفي، Sulfasalazine → التهاب القولون التقرحي والروماتويد — كلهم بقوا «يعالج» لأن الملصق بيقول علاج أساسي."
+      ]
+    },
     {
       "version": "1.9.1",
       "date": "2026-12-11",
