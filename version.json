@@ -1,13 +1,21 @@
 {
-  "versionName": "2.3.3",
-  "versionCode": 33,
+  "versionName": "2.3.4",
+  "versionCode": 34,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.3.3/PsychoRef-2.3.3-debug.apk",
-  "summary": "الكارت المطوي بقى عنوان بس — كل التفاصيل والمصادر جوه بعد الفتح، وسطر المصدر قصير «ملصق FDA · التاريخ».",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.3.4/PsychoRef-2.3.4-debug.apk",
+  "summary": "نقاط الاستطباب اتقسمت سطر سطر بدون تكرار، والترجمة العربية بشارة «ترجمة آلية»، وكارت الصورة الفاضي اتشال.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.3.4",
+      "date": "2026-12-11",
+      "changes": [
+        "نقاط نص المصدر: كل استطباب في سطر لوحده، بدون تكرار وبدون جمل مقطوعة، والنص العربي بيظهر بشارة «ترجمة آلية» والنص الإنجليزي الأصلي محفوظ في «النص الأصلي الكامل».",
+        "كارت الصورة الفاضي اتشال وبقى سطر صغير رمادي: «مفيش صورة رسمية متاحة»."
+      ]
+    },
     {
       "version": "2.3.3",
       "date": "2026-12-11",
