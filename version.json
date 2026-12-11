@@ -1,13 +1,23 @@
 {
-  "versionName": "1.8.1",
-  "versionCode": 22,
+  "versionName": "1.9.0",
+  "versionCode": 23,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.8.1/PsychoRef-1.8.1-debug.apk",
-  "summary": "مضادات حيوية للحلق والجيوب والتهابات الأذن: 12 دواء بملصقات FDA، والروابط 179.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.0/PsychoRef-1.9.0-debug.apk",
+  "summary": "اكتئاب ما بعد الولادة (Zuranolone وBrexanolone) + Calcitriol لفيتامين د، والروابط 181.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-11",
+      "changes": [
+        "اكتئاب ما بعد الولادة بقى فيه الدوا المعتمدين من FDA: Zuranolone (Zurzuvae) وBrexanolone (Zulresso) — بنصوص ملصقاتهم وSET ID وتاريخها، مع ربط «يعالج» للحالة من جملة الاستطباب.",
+        "فيتامين د: اتضاف Calcitriol (المستقلب النشط) لقسم الفيتامينات.",
+        "الروابط بقت 181، وحالات اكتئاب ما بعد الولادة بقت مربوطة بالدوا المعتمدين بدل ما كانت من غير دواء.",
+        "رفضنا ربط الدواين بالاكتئاب العام (استطبابهم اكتئاب ما بعد الولادة تحديدًا) — القرار متسجل في قائمة الرفض."
+      ]
+    },
     {
       "version": "1.8.1",
       "date": "2026-12-11",
