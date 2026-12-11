@@ -1,13 +1,21 @@
 {
-  "versionName": "1.9.0",
-  "versionCode": 23,
+  "versionName": "1.9.1",
+  "versionCode": 24,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.0/PsychoRef-1.9.0-debug.apk",
-  "summary": "اكتئاب ما بعد الولادة (Zuranolone وBrexanolone) + Calcitriol لفيتامين د، والروابط 181.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.9.1/PsychoRef-1.9.1-debug.apk",
+  "summary": "مراجعة روابط القلب والضغط: 6 روابط اتشالت و3 أنواع ربط اتصلحت، والروابط 175. زائد توضيح على صفحة حصى المرارة.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "1.9.1",
+      "date": "2026-12-11",
+      "changes": [
+        "مراجعة كاملة لروابط قسمي القلب والضغط والصداع والدوخة: 32 ربط، اتشال 6 روابط مش مسنودة بجملة الملصق، واتصلّحت 3 أنواع ربط غلط (علاج بدل علاج مساعد والعكس).",
+        "صفحة حصى المرارة بقى فيها سطر يوضح إن Ursodiol موجود في المرجع لكن ملصقه المعتمد هنا بيغطي التهاب الأقنية الصفراوية الأولي مش حصى المرارة."
+      ]
+    },
     {
       "version": "1.9.0",
       "date": "2026-12-11",
