@@ -1,13 +1,22 @@
 {
-  "versionName": "1.7.3",
-  "versionCode": 20,
+  "versionName": "1.8.0",
+  "versionCode": 21,
   "date": "2026-12-11",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.7.3/PsychoRef-1.7.3-debug.apk",
-  "summary": "تقسيم البيانات: فهرس خفيف (١ ميجا) ونص كل ملصق بيتحمّل عند الطلب — التطبيق بيفتح أسرع بكتير من غير أي تغيير في المحتوى.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v1.8.0/PsychoRef-1.8.0-debug.apk",
+  "summary": "قسم المخ والأعصاب بقى فيه علاج باركنسون: 8 أدوية بملصقات FDA كاملة، والروابط 163.",
   "dataBuild": "2026-12-11",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "1.8.0",
+      "date": "2026-12-11",
+      "changes": [
+        "قسم المخ والأعصاب بقى فيه علاج باركنسون: 8 أدوية (Levodopa/Carbidopa، Pramipexole، Ropinirole، Entacapone، Rasagiline، Selegiline، Amantadine، Trihexyphenidyl) — كلها بنص ملصق FDA وSET ID وتاريخه.",
+        "الروابط بقت 163: 5 روابط جديدة لمرض باركنسون من جملة «الاستخدامات» في الملصقات نفسها.",
+        "كل دواء جديد ليه صفحته الخمسة كاملة (دواعي الاستعمال، آلية العمل، الأعراض الجانبية، أعراض الانسحاب، خطة التخفيض) زي باقي الأدوية."
+      ]
+    },
     {
       "version": "1.7.3",
       "date": "2026-12-11",
