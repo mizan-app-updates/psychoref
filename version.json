@@ -1,13 +1,22 @@
 {
-  "versionName": "2.11.4",
-  "versionCode": 75,
+  "versionName": "2.11.5",
+  "versionCode": 76,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.4/PsychoRef-2.11.4-debug.apk",
-  "summary": "الربط على المادة الأساسية بس: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم = ٢٠٬٧٣٤ صفحة.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.5/PsychoRef-2.11.5-debug.apk",
+  "summary": "نسخة التسليم: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم، صفر إنجليزي في الواجهة، ومفيش فئة دوائية غير موثوقة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.5",
+      "date": "2026-12-12",
+      "changes": [
+        "٩٧ مضاد حيوي/مضاد فيروسي اتشالوا من قسم «نزلات البرد والإنفلونزا» — مفيش مضاد ميكروبي تحت القسم الغلط.",
+        "الفئة الدوائية تتعرض بس من مصدر موثوق (ملصق المادة أو ATC)؛ غير كده السطر بيتشال.",
+        "صفحة الدوا: دواعي الاستعمال ← الجرعة العربية ← أهم ٤ تحذيرات ← أهم ٤ أعراض ← التداخلات ← الحمل والرضاعة."
+      ]
+    },
     {
       "version": "2.11.4",
       "date": "2026-12-12",
