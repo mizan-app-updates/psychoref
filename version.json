@@ -1,13 +1,21 @@
 {
-  "versionName": "2.11.2",
-  "versionCode": 73,
+  "versionName": "2.11.3",
+  "versionCode": 74,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.2/PsychoRef-2.11.2-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.3/PsychoRef-2.11.3-debug.apk",
   "summary": "الربط على المادة الأساسية بس: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم = ٢٠٬٧٣٤ صفحة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.3",
+      "date": "2026-12-12",
+      "changes": [
+        "الفئة الدوائية موحّدة في كل مكان (شريط الصفحة، البطاقات، نتائج البحث، المفضلة، المقارنة) — كلها من نفس الحقل.",
+        "مكوّنات المستلزمات: ٨٢ مكوّن شائع بقى عربي وبينه اللاتيني بين قوسين (عسل (HONEY))."
+      ]
+    },
     {
       "version": "2.11.2",
       "date": "2026-12-12",
