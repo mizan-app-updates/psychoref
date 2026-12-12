@@ -1,13 +1,22 @@
 {
-  "versionName": "2.11.1",
-  "versionCode": 72,
+  "versionName": "2.11.2",
+  "versionCode": 73,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.1/PsychoRef-2.11.1-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.2/PsychoRef-2.11.2-debug.apk",
   "summary": "الربط على المادة الأساسية بس: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم = ٢٠٬٧٣٤ صفحة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.2",
+      "date": "2026-12-12",
+      "changes": [
+        "الفئة الدوائية بقت من تصنيف الملصق الدوائي الرسمي (EPC) مش من كود ATC — بيساكوديل بقى «مليّن منشّط» بدل «ملينات أسموزية».",
+        "قاموس فئات عربي موسّع (٢٣٧ فئة).",
+        "الأقسام الفاضية اتلمّت في سطر واحد: «أقسام مش موجودة في المصدر: …» بدل ٤ كروت فاضية."
+      ]
+    },
     {
       "version": "2.11.1",
       "date": "2026-12-12",
