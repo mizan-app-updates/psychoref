@@ -1,13 +1,22 @@
 {
-  "versionName": "2.12.1",
-  "versionCode": 83,
+  "versionName": "2.12.2",
+  "versionCode": 84,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.12.1/PsychoRef-2.12.1-debug.apk",
-  "summary": "٧٥٢٠ دواء مفرد من ملصقات FDA الرسمية بترجمة عربية كاملة — التوليفات مش محسوبة كأدوية.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.12.2/PsychoRef-2.12.2-debug.apk",
+  "summary": "٦٥٥٣ دواء حقيقي (وصفة أو بدون وصفة) — الكيماويات المعملية ومستحضرات التجميل والمنظفات مستبعدة، والأدوية النفسية والعصبية في أول الفهرس.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.12.2",
+      "date": "2026-12-12",
+      "changes": [
+        "فلتر الأدوية الحقيقية: بس HUMAN PRESCRIPTION/OTC، ومستبعد الكيماويات المعملية والتجميل والمنظفات ومعاجين الأسنان وغسول الفم والمطهرات السطحية ومضادات العرق (١٩٧٥ مدخل).",
+        "الأدوية النفسية والعصبية بقت في أول الفهرس.",
+        "٦٥٥٣ دواء حقيقي."
+      ]
+    },
     {
       "version": "2.12.1",
       "date": "2026-12-12",
