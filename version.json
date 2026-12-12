@@ -1,13 +1,21 @@
 {
-  "versionName": "2.11.7",
-  "versionCode": 78,
+  "versionName": "2.11.8",
+  "versionCode": 79,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.7/PsychoRef-2.11.7-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.8/PsychoRef-2.11.8-debug.apk",
   "summary": "نسخة التسليم: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم، صفر إنجليزي في الواجهة، ومفيش فئة دوائية غير موثوقة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.8",
+      "date": "2026-12-12",
+      "changes": [
+        "أرقام الجرعات والتركيزات بقت لاتينية (25 ملغ، 200 مجم) — مفيش لبس بين ٥ و٠ في النصوص الطبية.",
+        "اتشال التغميق العشوائي في وسط الجمل؛ التغميق للعناوين بس."
+      ]
+    },
     {
       "version": "2.11.7",
       "date": "2026-12-12",
