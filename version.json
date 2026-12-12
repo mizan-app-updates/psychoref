@@ -1,13 +1,23 @@
 {
-  "versionName": "2.10.1",
-  "versionCode": 67,
+  "versionName": "2.10.2",
+  "versionCode": 68,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.10.1/PsychoRef-2.10.1-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.10.2/PsychoRef-2.10.2-debug.apk",
   "summary": "قاعدة الأدوية اتوسّعت: ٥٤٠ مادة و٦٬٩٤٨ منتج مصري بيفتحوا على صفحة كاملة، وصفر إنجليزي في صفحة الدوا.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.10.2",
+      "date": "2026-12-12",
+      "changes": [
+        "اتشالت ١٤٢ صورة عليها علامة مائية لصيدلية (Gardenia/Nawar) — الصفحة بتعرض الشكل التوضيحي بدلها.",
+        "الفئات الدوائية عربية (محفزات حركة الأمعاء، مضادات حيوية…) — مفيش أسماء فئات إنجليزي.",
+        "اتشال تكرار النقاط في كل الأقسام (٨٦٠ نقطة مكررة).",
+        "٥٤٠ مادة و٦٬٩٤٨ منتج مصري بيفتحوا على صفحة كاملة."
+      ]
+    },
     {
       "version": "2.10.1",
       "date": "2026-12-12",
