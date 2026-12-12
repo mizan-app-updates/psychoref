@@ -1,13 +1,21 @@
 {
-  "versionName": "2.11.5",
-  "versionCode": 76,
+  "versionName": "2.11.6",
+  "versionCode": 77,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.5/PsychoRef-2.11.5-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.6/PsychoRef-2.11.6-debug.apk",
   "summary": "نسخة التسليم: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم، صفر إنجليزي في الواجهة، ومفيش فئة دوائية غير موثوقة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.6",
+      "date": "2026-12-12",
+      "changes": [
+        "أرقام صفحة التغطية متزامنة مع قاعدة البيانات: ٩٬١٨٨ مربوط و٩٬٥٧٧ غير مربوط.",
+        "٩٧ مضاد ميكروبي اتشالوا من قسم نزلات البرد."
+      ]
+    },
     {
       "version": "2.11.5",
       "date": "2026-12-12",
