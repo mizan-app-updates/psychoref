@@ -1,13 +1,22 @@
 {
-  "versionName": "2.12.0",
-  "versionCode": 82,
+  "versionName": "2.12.1",
+  "versionCode": 83,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.12.0/PsychoRef-2.12.0-debug.apk",
-  "summary": "٤٠٩٢ دواء مفرد من ملصقات FDA الرسمية، بترجمة عربية، بدون أي نص مولّد، والفهرس مرقّم بيفتح فورًا.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.12.1/PsychoRef-2.12.1-debug.apk",
+  "summary": "٧٥٢٠ دواء مفرد من ملصقات FDA الرسمية بترجمة عربية كاملة — التوليفات مش محسوبة كأدوية.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.12.1",
+      "date": "2026-12-12",
+      "changes": [
+        "التطبيق بقى فيه ٧٥٢٠ دواء مفرد من ملصقات FDA — كل الأدوية المفردة المتاحة في openFDA بمحتوى رسمي.",
+        "الترجمة العربية كاملة لكل الأدوية (مفيش صفحة إنجليزي تحت عنوان عربي).",
+        "التوليفات (١٤٤٣) مستبعدة من العدّ — مش أدوية مفردة."
+      ]
+    },
     {
       "version": "2.12.0",
       "date": "2026-12-12",
