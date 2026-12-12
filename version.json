@@ -1,13 +1,23 @@
 {
-  "versionName": "2.11.0",
-  "versionCode": 71,
+  "versionName": "2.11.1",
+  "versionCode": 72,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.0/PsychoRef-2.11.0-debug.apk",
-  "summary": "١١٬٩٦٨ منتج مصري بيفتح على صفحة مادة كاملة — تعدّينا هدف العشرة آلاف.",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.1/PsychoRef-2.11.1-debug.apk",
+  "summary": "الربط على المادة الأساسية بس: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم = ٢٠٬٧٣٤ صفحة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.1",
+      "date": "2026-12-12",
+      "changes": [
+        "الربط بقى على المادة الأساسية للمنتج بس — أي منتج مادته الأساسية مش في المرجع مابيفتحش صفحة.",
+        "٩٬١٨٨ منتج دوائي بيفتح على صفحة كاملة (بعد التضييق)، و١١٬٥٤٦ مستلزم في قسم الصيدلية.",
+        "مطابقة أسماء إضافية (تقريب الحروف) لمواد مكتوبة بتهجئة مختلفة.",
+        "المنتج التوليفة بيوضّح إن النص من صفحة مادة أساسية وأن فيه مكوّنات مش مغطاة."
+      ]
+    },
     {
       "version": "2.11.0",
       "date": "2026-12-12",
