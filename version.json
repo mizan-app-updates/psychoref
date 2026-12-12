@@ -1,13 +1,21 @@
 {
-  "versionName": "2.10.3",
-  "versionCode": 69,
+  "versionName": "2.10.4",
+  "versionCode": 70,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.10.3/PsychoRef-2.10.3-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.10.4/PsychoRef-2.10.4-debug.apk",
   "summary": "قاعدة الأدوية اتوسّعت: ٥٤٠ مادة و٦٬٩٤٨ منتج مصري بيفتحوا على صفحة كاملة، وصفر إنجليزي في صفحة الدوا.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.10.4",
+      "date": "2026-12-12",
+      "changes": [
+        "اتشالت مراجع المصدر من النصوص: أي «[انظر الدراسات السريرية (١٤)]» أو أقواس أرقام مراجع.",
+        "الفئة الدوائية الفرعية بتظهر بس لو مختلفة عن الفئة الدوائية (مفيش سطر مكرر)."
+      ]
+    },
     {
       "version": "2.10.3",
       "date": "2026-12-12",
