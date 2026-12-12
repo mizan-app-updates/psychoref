@@ -1,13 +1,21 @@
 {
-  "versionName": "2.11.3",
-  "versionCode": 74,
+  "versionName": "2.11.4",
+  "versionCode": 75,
   "date": "2026-12-12",
-  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.3/PsychoRef-2.11.3-debug.apk",
+  "apkUrl": "https://github.com/mizan-app-updates/psychoref/releases/download/v2.11.4/PsychoRef-2.11.4-debug.apk",
   "summary": "الربط على المادة الأساسية بس: ٩٬١٨٨ منتج دوائي + ١١٬٥٤٦ مستلزم = ٢٠٬٧٣٤ صفحة.",
   "dataBuild": "2026-12-12",
   "minSdk": 23,
   "package": "com.psychoref.app",
   "changelog": [
+    {
+      "version": "2.11.4",
+      "date": "2026-12-12",
+      "changes": [
+        "الفئة الدوائية بتتعرض بس لو مصدرها الملصق الرسمي أو تصنيف ATC للمادة — لو المصدر ضعيف السطر بيتشال بدل ما يعرض فئة غلط.",
+        "الشريط بياخد الفئة أو القسم العربي لما الفئة مش موثوقة."
+      ]
+    },
     {
       "version": "2.11.3",
       "date": "2026-12-12",
